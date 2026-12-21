@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Plain Tofu | True Delight</title>
+  <meta name="description" content="Fresh, soft True Delight Plain Tofu, 200 g for ₹120.">
+  <link rel="canonical" href="https://truedelight.co.in/plain-tofu.html">
+  <link rel="icon" href="assets/true-delight-logo.png" type="image/png">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="announcement">Free delivery on orders over ₹499</div>
+  <header>
+    <a class="brand" href="index.html" aria-label="True Delight home">
+      <img class="brand-logo" src="assets/true-delight-logo.png" alt="True Delight — Fresh Tofu" width="190" height="154">
+    </a>
+    <nav aria-label="Main navigation">
+      <a href="index.html#shop" aria-current="page">Shop tofu</a>
+      <a href="index.html#story">Our story</a>
+      <a href="recipes.html">Recipes</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+    <div class="header-actions">
+      <a class="icon-btn cart" href="cart.html" aria-label="Shopping cart">
+        <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 5h2l2.4 9.2a2 2 0 002 1.5h7.8a2 2 0 001.9-1.4L21 8H7"></path><circle cx="10" cy="19" r="1"></circle><circle cx="18" cy="19" r="1"></circle></svg>
+        <span class="cart-count">0</span><span>Cart</span>
+      </a>
+    </div>
+  </header>
+
+  <main class="product-page">
+    <div class="product-detail">
+      <figure class="product-detail-image">
+        <img src="assets/plain-tofu.jpg" alt="Plain tofu cubes on a white plate">
+        <figcaption>Plain Tofu<p class="product-price">₹120 <span>200 g</span></p></figcaption>
+      </figure>
+      <section class="product-detail-copy" aria-labelledby="product-title">
+        <div class="eyebrow">Freshly made daily</div>
+        <h1 id="product-title">Plain <em>Tofu.</em></h1>
+        <p>Fresh, soft tofu crafted for everyday cooking, from nourishing bowls to rich curries.</p>
+        <div class="purchase-actions">
+          <div class="quantity-control" aria-label="Select quantity">
+            <button class="quantity-step" type="button" data-quantity-change="-1" aria-label="Decrease quantity" disabled>−</button>
+            <output class="quantity-value" data-quantity-value id="product-quantity" aria-live="polite">1</output>
+            <button class="quantity-step" type="button" data-quantity-change="1" aria-label="Increase quantity">+</button>
+          </div>
+          <button class="primary-button" type="button" data-add-to-cart="plain-tofu" data-quantity-source="product-quantity">Add to cart</button>
+          <button class="primary-button secondary-button" type="button" data-proceed-to-address="plain-tofu" data-quantity-source="product-quantity">Proceed</button>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer>
+    <div class="footer-bottom"><span>© 2026 True Delight Foods</span><a href="https://truedelight.co.in/">truedelight.co.in</a></div>
+  </footer>
+  <script src="cart.js"></script>
+</body>
+</html>

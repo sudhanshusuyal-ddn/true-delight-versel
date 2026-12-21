@@ -1,0 +1,1 @@
+window.TRUE_DELIGHT_API_BASE = "";
