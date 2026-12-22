@@ -300,13 +300,17 @@ function renderPaymentDetails() {
               })
             });
             const verification = await verificationResponse.json();
-            if (!verificationResponse.ok || verification.verified !== true) {
-              throw new Error(verification.error || "Payment could not be verified.");
-            }
+            if (
+  !verificationResponse.ok ||
+  verification.verified !== true ||
+  verification.saved !== true
+) {
+  throw new Error(verification.error || "Payment or order saving failed.");
+}
 
-            localStorage.setItem("true-delight-payment", JSON.stringify(verification));
-            status.textContent = `Payment verified and order saved to True Delight. Payment ID: ${verification.paymentId}`;
-            paymentButton.textContent = "Payment complete";
+localStorage.setItem("true-delight-payment", JSON.stringify(verification));
+status.textContent = `Payment verified and order saved. Payment ID: ${verification.paymentId}`;
+paymentButton.textContent = "Payment complete";
           } catch (error) {
             status.textContent = `${error.message} Do not retry until you confirm the payment status with support.`;
           } finally {
