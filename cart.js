@@ -305,7 +305,7 @@ function renderPaymentDetails() {
             }
 
             localStorage.setItem("true-delight-payment", JSON.stringify(verification));
-            status.textContent = `Payment verified. Payment ID: ${verification.paymentId}`;
+            status.textContent = `Payment verified and order saved to True Delight. Payment ID: ${verification.paymentId}`;
             paymentButton.textContent = "Payment complete";
           } catch (error) {
             status.textContent = `${error.message} Do not retry until you confirm the payment status with support.`;
