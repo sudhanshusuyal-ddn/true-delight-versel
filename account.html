@@ -1,0 +1,80 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Account — True Delight</title>
+  <link rel="stylesheet" href="account.css">
+</head>
+<body>
+
+  <header class="account-header">
+    <a href="index.html">
+      <img src="assets/true-delight-logo.png"
+           alt="True Delight"
+           width="100">
+    </a>
+    <a href="index.html" class="back-link">← Continue Shopping</a>
+  </header>
+
+  <main class="account-container">
+
+    <div class="account-card">
+      <h1>Welcome to <em>True Delight</em></h1>
+      <p class="subtitle">Your fresh tofu journey starts here.</p>
+
+      <div id="auth-section">
+
+        <div class="tabs">
+          <button id="login-tab" class="active">Login</button>
+          <button id="signup-tab">Create Account</button>
+        </div>
+
+        <form id="auth-form">
+          <div id="name-field" hidden>
+            <label for="full-name">Full Name</label>
+            <input id="full-name" type="text"
+                   autocomplete="name">
+          </div>
+
+          <label for="email">Email Address</label>
+          <input id="email" type="email"
+                 autocomplete="email" required>
+
+          <label for="password">Password</label>
+          <input id="password" type="password"
+                 autocomplete="current-password"
+                 minlength="6" required>
+
+          <button type="submit" id="submit-btn">
+            Login
+          </button>
+        </form>
+
+        <button id="forgot-password" class="text-button">
+          Forgot Password?
+        </button>
+
+        <p id="message" role="status"></p>
+      </div>
+
+      <div id="account-section" hidden>
+        <h2>My Account</h2>
+        <p id="welcome-message"></p>
+
+        <div class="account-menu">
+          <a href="index.html">Shop Products</a>
+          <a href="cart.html">My Cart</a>
+        </div>
+
+        <button id="logout-btn">Logout</button>
+      </div>
+
+    </div>
+  </main>
+
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="account.js"></script>
+</body>
+</html>
